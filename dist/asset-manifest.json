@@ -1,0 +1,50 @@
+{
+  "/assets/PuckPageEditor-D_EiednJ.js": {
+    "hash": "c6466a818bb0f40f1d5501b2976e4ffd121a1dce8b74558ffbf7e026f289edf6",
+    "size": 3603
+  },
+  "/assets/icons-CGGRTASa.js": {
+    "hash": "216e4c2bd985a9740e05c26acdbbfbd9c543eda9e0500ec76a28f6f69ab2042c",
+    "size": 13785
+  },
+  "/assets/index-Cw4UHNRR.js": {
+    "hash": "28ddfa571f5f3ca39401693a102f85a2df818e42dd2001dd5e14fcb024613ccc",
+    "size": 165085
+  },
+  "/assets/index-t50fmPOd.css": {
+    "hash": "1f8dc6f019cf3f6fa8f464647ddeec0a7a1f4dbfee5418e7a45637c3d6167436",
+    "size": 65522
+  },
+  "/assets/stripe-B0HAhLET.js": {
+    "hash": "016b04d2aa462e3952db2a4568e5f42fad8f7bfa7f2a7e650d148e78f5623fe2",
+    "size": 2278
+  },
+  "/assets/vendor-BdM9PqjS.css": {
+    "hash": "199e1aaef7298b981414ae5bb9d6a24033ae4af935c5c27068427afcc1b1414d",
+    "size": 59834
+  },
+  "/assets/vendor-DNPD7bLv.js": {
+    "hash": "ae5a6eb0b27e9b68d637c05a4b6aabacdf98ce1a0198e9aa26d308f4595a19c9",
+    "size": 1343630
+  },
+  "/cart.png": {
+    "hash": "7f447e40edee2caa22d91ccab3420324a3ed86c61b1dc6fa3dd8a53fb2ea0c82",
+    "size": 45827
+  },
+  "/index.html": {
+    "hash": "6f24bfb2db0a0513d36017a7bca7be085293f83d721801ddf3eeabcd8ab35db5",
+    "size": 760
+  },
+  "/logo.png": {
+    "hash": "876df5d6c4960441007de433e054433e06c14d6233c331cb351dc5db02ab5f35",
+    "size": 648990
+  },
+  "/logo.svg": {
+    "hash": "1e7acf9b67412ab2d260d9cd504d4f66bfc1f79b1c4dbcca2a1a68cd6e1f2af2",
+    "size": 760
+  },
+  "/skinnylogo.png": {
+    "hash": "29380663a5375bc9ac63b26d91a3542ec9654cc55d68f20b151859832b80a991",
+    "size": 283578
+  }
+}
